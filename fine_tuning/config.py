@@ -13,7 +13,7 @@ import os
 THIS_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.dirname(THIS_DIR)
 
-TRAIN_DATA_PATH = os.path.join(REPO_ROOT, "data", "sample_train.jsonl")
+TRAIN_DATA_PATH = os.path.join(REPO_ROOT, "data", "sample_train_fixed.jsonl")
 EVAL_PROMPTS_PATH = os.path.join(REPO_ROOT, "data", "eval_prompts.jsonl")
 
 OUTPUT_DIR = os.path.join(THIS_DIR, "outputs")
