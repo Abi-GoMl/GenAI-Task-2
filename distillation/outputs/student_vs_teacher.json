@@ -1,0 +1,60 @@
+{
+  "summary": {
+    "teacher_total_params": 760547328,
+    "student_total_params": 750979072,
+    "param_reduction_pct": 1.3,
+    "avg_teacher_rouge_l": 0.0,
+    "avg_student_rouge_l": 0.0,
+    "quality_gap": 0.0,
+    "avg_teacher_latency_s": 2.339,
+    "avg_student_latency_s": 1.598,
+    "speedup_x": 1.46
+  },
+  "examples": [
+    {
+      "prompt": "Can you make a cake for someone with a severe egg allergy?",
+      "teacher_answer": "Sweet Layers Bakery can accommodate this customer's severe egg allergy by using a separate, egg-free cake recipe. We can also choose a different type of cake or make it a cake made from alternative flours that are egg-free. Please let me know the best option for the customer and we will make sure to prepare it accordingly.",
+      "teacher_rouge_l": null,
+      "teacher_latency_s": 4.099,
+      "student_answer": "Yes, I can make a cake for someone with a severe egg allergy. I'll make sure to use only egg-free ingredients and take extra precautions to avoid cross-contamination. Would you like me to make a different type of cake or cake design?",
+      "student_rouge_l": null,
+      "student_latency_s": 1.667
+    },
+    {
+      "prompt": "How early do I need to book a three-tier wedding cake?",
+      "teacher_answer": "Sweet Layers Bakery is a popular destination, and our three-tier wedding cake is a favorite among our customers. I can confirm that we typically have a minimum of 3 months' advance notice for booking a three-tier wedding cake. However, I can also offer a 30-day notice option for a smaller cake. Please let me know which option suits you best, and I'll be happy to assist you in booking your perfect wedding cake.",
+      "teacher_rouge_l": null,
+      "teacher_latency_s": 2.804,
+      "student_answer": "Sweet Layers Bakery typically offers three-tier wedding cakes for our customers.  We usually don't accept bookings for these cakes before May 1st of the year prior to the wedding.  We can, however, make some adjustments to accommodate your needs.",
+      "student_rouge_l": null,
+      "student_latency_s": 1.475
+    },
+    {
+      "prompt": "What's the smallest cake size you offer?",
+      "teacher_answer": "Our smallest cake size is 1.5 inches in diameter, which is perfect for a special occasion or a birthday treat. We can also offer a 1-inch diameter cake for a more substantial dessert.",
+      "teacher_rouge_l": null,
+      "teacher_latency_s": 1.674,
+      "student_answer": "We offer cakes in various sizes, including the Mini Bundt Cake (1.5 inches) and the Bite-Sized Cake (4 inches). These smaller cakes are perfect for special occasions or as a treat. We also offer custom cake sizes and flavors to suit your needs.",
+      "student_rouge_l": null,
+      "student_latency_s": 2.039
+    },
+    {
+      "prompt": "Do you deliver outside a 10 mile radius?",
+      "teacher_answer": "Sweet Layers Bakery offers delivery for orders within a 10-mile radius. For orders outside this radius, we can provide local pickup or offer a local delivery service at a discounted rate. Please note that delivery and local pickup options may be subject to change.",
+      "teacher_rouge_l": null,
+      "teacher_latency_s": 1.697,
+      "student_answer": "Yes, we do offer delivery for orders within a 10-mile radius. You can choose to have your cake delivered within 10 miles of your Sweet Layers Bakery location for a flat delivery fee of $10. We also offer a 'Sweet Delivery' service for orders over 10 miles, which includes a complimentary delivery service.",
+      "student_rouge_l": null,
+      "student_latency_s": 1.912
+    },
+    {
+      "prompt": "Is your buttercream made with real butter?",
+      "teacher_answer": "Sweet Layers Bakery uses real butter in our buttercream frosting. It's a key ingredient that gives our frosting its rich and creamy texture. We believe that using real butter is what makes our buttercream truly special.",
+      "teacher_rouge_l": null,
+      "teacher_latency_s": 1.419,
+      "student_answer": "We do use real butter in our buttercream frosting. It gives it a richer, more velvety texture that our customers love.",
+      "student_rouge_l": null,
+      "student_latency_s": 0.898
+    }
+  ]
+}
